@@ -1,0 +1,166 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Home | BookNest
+{% endblock %}
+
+{% block content %}
+
+<!-- PREMIUM HERO SECTION -->
+
+<section class="luxury-hero">
+
+    <div class="hero-left">
+
+        <span class="eyebrow">✦ THE WORLD OF BOOKS</span>
+
+        <h1>
+            Every Book
+            <span>Opens a New</span>
+            World.
+        </h1>
+
+        <p>
+            Discover stories that inspire, ideas that transform
+            and books that stay with you forever.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#books" class="primary-btn">
+                Explore Collection <span>→</span>
+            </a>
+
+            <a href="#bestsellers" class="secondary-btn">
+                Best Sellers
+            </a>
+        </div>
+
+        <div class="hero-benefits">
+            <div>
+                <strong>✦</strong>
+                <span>Curated Books</span>
+            </div>
+
+            <div>
+                <strong>✧</strong>
+                <span>Quality Reads</span>
+            </div>
+
+            <div>
+                <strong>♡</strong>
+                <span>Made for Readers</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <div class="hero-glow"></div>
+
+        <div class="floating-book book-left">
+            <img
+                src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+                alt="Atomic Habits book cover">
+        </div>
+
+        <div class="floating-book book-center">
+            <img
+                src="https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg"
+                alt="The Psychology of Money book cover">
+        </div>
+
+        <div class="floating-book book-right">
+            <img
+                src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg"
+                alt="The Alchemist book cover">
+        </div>
+
+        <div class="hero-caption">
+            <span>BOOKNEST COLLECTION</span>
+            <strong>Stories Worth Discovering</strong>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BOOK COLLECTION -->
+
+<section class="books-section" id="books">
+
+    <div class="section-heading">
+        <span>DISCOVER YOUR NEXT READ</span>
+        <h2>Explore Our Collection</h2>
+        <p>Handpicked books for curious minds.</p>
+    </div>
+
+    <div class="book-list">
+
+        {% for book in books %}
+
+        
+
+        <div class="book-card">
+
+            <!-- BOOK IMAGE -->
+
+            <div class="book-image">
+
+                {% if book.images %}
+                    <img
+                        src="{{ book.images.url }}"
+                        alt="{{ book.title }}">
+                {% else %}
+                    <div class="no-book-image">
+                        <span>📖</span>
+                        <p>Cover Coming Soon</p>
+                    </div>
+                {% endif %}
+
+            </div>
+
+            <!-- BOOK DETAILS -->
+
+            <span class="book-label">BOOKNEST PICK</span>
+
+            <h3>{{ book.title }}</h3>
+
+            <p class="book-author">
+                By {{ book.author }}
+            </p>
+
+            <strong class="book-price">
+                ₹{{ book.price }}
+            </strong>
+
+            <p class="book-description">
+                {{ book.description }}
+            </p>
+
+            <p class="book-stock">
+                {% if book.stock > 0 %}
+                    Available: {{ book.stock }}
+                {% else %}
+                    Currently Out of Stock
+                {% endif %}
+            </p>
+
+        </div>
+
+        {% empty %}
+
+        <p class="empty-books">
+            No books available right now.
+        </p>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,106 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Sign Up | BookNest{% endblock %}
+
+{% block content %}
+
+<section class="login-page signup-page">
+
+    <!-- LEFT SIGNUP PANEL -->
+
+    <div class="login-left">
+
+        <a href="{% url 'home' %}" class="login-logo">
+            <span>Book</span><span>Nest</span><b>.</b>
+        </a>
+
+        <div class="login-content">
+
+            <h1>Create Account</h1>
+
+            <p class="login-description">
+                Join BookNest and discover your next favourite book.
+            </p>
+
+            <div class="login-or">
+                <span></span>
+                <small>GET STARTED</small>
+                <span></span>
+            </div>
+
+            <form method="POST" class="signup-form">
+
+                {% csrf_token %}
+
+                {{ form.non_field_errors }}
+
+                <div class="login-field">
+                    <label for="{{ form.username.id_for_label }}">
+                        Username
+                    </label>
+                    {{ form.username }}
+                    {{ form.username.errors }}
+                </div>
+
+                <div class="login-field">
+                    <label for="{{ form.email.id_for_label }}">
+                        Email Address
+                    </label>
+                    {{ form.email }}
+                    {{ form.email.errors }}
+                </div>
+
+                <div class="login-field">
+                    <label for="{{ form.password1.id_for_label }}">
+                        Password
+                    </label>
+                    {{ form.password1 }}
+                    {{ form.password1.errors }}
+                </div>
+
+                <div class="login-field">
+                    <label for="{{ form.password2.id_for_label }}">
+                        Confirm Password
+                    </label>
+                    {{ form.password2 }}
+                    {{ form.password2.errors }}
+                </div>
+
+                <button type="submit" class="login-submit">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="login-register">
+                Already have an account?
+                <a href="{% url 'login' %}">Log In</a>
+            </p>
+
+            <a href="{% url 'home' %}" class="login-back">
+                ← Back to BookNest
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT IMAGE PANEL -->
+
+    <div class="login-right">
+        <img src="{% static 'images/signup-library.png' %}"
+     alt="A warm and cozy library desk">
+
+        <div class="login-image-overlay">
+            <span>YOUR STORY STARTS HERE</span>
+            <h2>Discover. Read. Grow.</h2>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

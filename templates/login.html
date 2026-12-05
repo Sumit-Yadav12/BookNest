@@ -1,0 +1,94 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Login | BookNest{% endblock %}
+
+{% block content %}
+
+<section class="login-page">
+
+    <!-- LEFT LOGIN PANEL -->
+
+    <div class="login-left">
+
+        <a href="{% url 'home' %}" class="login-logo">
+            <span>Book</span><span>Nest</span><b>.</b>
+        </a>
+
+        <div class="login-content">
+
+            <h1>Welcome Back!</h1>
+
+            <p class="login-description">
+                Welcome back to BookNest! Please enter your details.
+            </p>
+
+            <div class="login-or">
+                <span></span>
+                <small>YOUR ACCOUNT</small>
+                <span></span>
+            </div>
+
+            <form method="POST" class="login-form">
+
+                {% csrf_token %}
+
+                <input type="hidden" name="next"
+                       value="{{ request.GET.next|default:'' }}">
+
+                {{ form.non_field_errors }}
+
+                <div class="login-field">
+                    <label for="{{ form.username.id_for_label }}">
+                        Username
+                    </label>
+                    {{ form.username }}
+                    {{ form.username.errors }}
+                </div>
+
+                <div class="login-field">
+                    <label for="{{ form.password.id_for_label }}">
+                        Password
+                    </label>
+                    {{ form.password }}
+                    {{ form.password.errors }}
+                </div>
+
+                <button type="submit" class="login-submit">
+                    Log In
+                </button>
+
+            </form>
+
+            <p class="login-register">
+                Don't have an account?
+                <a href="{% url 'signup' %}">Register for free</a>
+            </p>
+
+            <a href="{% url 'home' %}" class="login-back">
+                ← Back to BookNest
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT IMAGE PANEL -->
+
+    <div class="login-right">
+        <img
+            src="{% static 'images/login-library.png' %}"
+            alt="A reader surrounded by books in a library"
+        >
+
+        <div class="login-image-overlay">
+            <span>BOOKNEST COLLECTION</span>
+            <h2>Get Lost in a Good Book.</h2>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

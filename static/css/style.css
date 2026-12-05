@@ -1,0 +1,1075 @@
+/* =========================================
+   BOOKNEST - GLOBAL STYLES
+========================================= */
+
+:root {
+    --cream: #F8F5EE;
+    --white: #FFFFFF;
+    --green: #111111;
+    --green-light: #222222;
+    --gold: #111111;
+    --text: #777777;
+    --border: #E5E5E5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--white);
+    color: var(--green);
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.site-header {
+    width: 100%;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    z-index: 10;
+}
+
+.navbar {
+    width: 100%;
+    max-width: 1500px;
+    min-height: 78px;
+    margin: auto;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Brand logo */
+
+.brand-logo {
+    display: inline-flex;
+    align-items: baseline;
+    color: var(--green);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 0.3s ease;
+}
+
+.brand-book {
+    color: var(--green);
+}
+
+.brand-nest {
+    color: var(--gold);
+    font-weight: 500;
+}
+
+.brand-dot {
+    color: var(--green);
+    font-size: 38px;
+}
+
+.brand-logo:hover {
+    opacity: 0.8;
+}
+
+/* Navigation links */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.nav-link {
+    color: #666666;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--green);
+}
+
+.nav-link.active {
+    padding: 12px 16px;
+    background: #FFFFFF;
+    border-radius: 10px;
+}
+
+/* Navbar actions */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-button {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: var(--green);
+    cursor: pointer;
+}
+
+.nav-divider {
+    width: 1px;
+    height: 30px;
+    margin: 0 3px;
+    background: var(--border);
+}
+
+.bag-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 41px;
+    height: 41px;
+    border: 1px solid #E5E5E5;
+    border-radius: 9px;
+    background: #FAFAF8;
+    color: var(--green);
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.bag-button:hover {
+    background: #F0F0F0;
+}
+
+.login-button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 9px;
+    background: #F0F0F0;
+    color: var(--green-light);
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-button:hover {
+    background: #E5E5E5;
+}
+
+.nav-actions form {
+    margin: 0;
+}
+
+.signup-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border-radius: 9px;
+    background: var(--green-light);
+    color: #FFFFFF;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.signup-button:hover {
+    background: var(--green);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   HOMEPAGE - PREMIUM HERO
+========================================= */
+
+.luxury-hero {
+    min-height: 620px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    overflow: hidden;
+    background: linear-gradient(110deg, #F8F5EE 48%, #EDE9DF 100%);
+}
+
+.hero-left {
+    flex: 1;
+    max-width: 550px;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero-left h1 {
+    margin-bottom: 25px;
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 5vw, 72px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.hero-left h1 span {
+    display: block;
+    color: var(--gold);
+    font-style: italic;
+}
+
+.hero-left > p {
+    max-width: 440px;
+    margin-bottom: 30px;
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Hero buttons */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.primary-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    border-radius: 7px;
+    background: var(--green);
+    color: #FFFFFF;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    background: var(--gold);
+    transform: translateY(-3px);
+}
+
+.primary-btn span {
+    font-size: 20px;
+}
+
+.secondary-btn {
+    padding: 14px 23px;
+    border: 1px solid var(--green);
+    border-radius: 7px;
+    color: var(--green);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+    background: var(--green);
+    color: #FFFFFF;
+}
+
+/* Hero benefits */
+
+.hero-benefits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.hero-benefits div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #666666;
+    font-size: 12px;
+}
+
+.hero-benefits strong {
+    color: var(--gold);
+    font-size: 22px;
+}
+
+
+/* =========================================
+   HOMEPAGE - 3D BOOK SHOWCASE
+========================================= */
+
+.hero-right {
+    position: relative;
+    flex: 1;
+    max-width: 600px;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 48% 48% 12px 12px;
+    background: radial-gradient(ellipse, #DAD8C9 0%, #EAE7DC 48%, transparent 72%);
+}
+
+.floating-book {
+    position: absolute;
+    width: 175px;
+    height: 265px;
+    overflow: hidden;
+    border-radius: 4px;
+    background: #FFFFFF;
+    box-shadow: 10px 18px 30px rgba(24, 43, 33, 0.25);
+}
+
+.floating-book img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book-left {
+    top: 105px;
+    left: 7%;
+    z-index: 1;
+    animation: floatLeft 4s ease-in-out infinite;
+}
+
+.book-center {
+    top: 55px;
+    z-index: 3;
+    width: 195px;
+    height: 295px;
+    animation: floatCenter 4s ease-in-out infinite;
+}
+
+.book-right {
+    top: 115px;
+    right: 7%;
+    z-index: 2;
+    animation: floatRight 4s ease-in-out infinite;
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.hero-caption span {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.hero-caption strong {
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+/* Book animations */
+
+@keyframes floatLeft {
+    0%, 100% { transform: translateY(0) rotate(-13deg); }
+    50% { transform: translateY(-12px) rotate(-10deg); }
+}
+
+@keyframes floatCenter {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-16px); }
+}
+
+@keyframes floatRight {
+    0%, 100% { transform: translateY(0) rotate(12deg); }
+    50% { transform: translateY(-10px) rotate(9deg); }
+}
+
+
+/* =========================================
+   HOMEPAGE - BOOK COLLECTION
+========================================= */
+
+.books-section {
+    padding: 85px 8%;
+    background: var(--white);
+    scroll-margin-top: 40px;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+.section-heading span {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    margin: 12px 0;
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 40px;
+}
+
+.section-heading p {
+    color: #777777;
+    font-size: 15px;
+}
+
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.book-card {
+    position: relative;
+    padding: 25px;
+    border: 1px solid #E8E8E8;
+    border-radius: 12px;
+    background: #F7F5F0;
+    transition: all 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(23, 61, 48, 0.10);
+}
+
+.book-label {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.book-card h3 {
+    margin-bottom: 9px;
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.book-card p {
+    margin-bottom: 10px;
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.book-card strong {
+    color: var(--gold);
+    font-size: 18px;
+}
+
+
+/* =========================================
+   LOGIN PAGE - CENTERED SPLIT CARD
+========================================= */
+
+/* The login page hides the normal site navbar/footer. */
+
+body:has(.login-page) {
+    min-height: 100vh;
+    background: #F3F1EC;
+}
+
+body:has(.login-page) .site-header,
+body:has(.login-page) .site-footer {
+    display: none;
+}
+
+body:has(.login-page) main {
+    margin: 0;
+    padding: 1px 0;
+}
+
+/* Centered card */
+
+.login-page {
+    width: 90%;
+    max-width: 1050px;
+    min-height: 620px;
+    margin: 55px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #FFFFFF;
+    box-shadow: 0 20px 55px rgba(23, 61, 48, 0.12);
+}
+
+/* Left login panel */
+
+.login-left {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 12%;
+    background: #FFFFFF;
+}
+
+.login-logo {
+    display: inline-flex;
+    align-items: baseline;
+    width: fit-content;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    text-decoration: none;
+}
+
+.login-logo span:first-child {
+    color: var(--green);
+}
+
+.login-logo span:nth-child(2) {
+    color: var(--gold);
+    font-weight: 500;
+}
+
+.login-logo b {
+    color: var(--green);
+    font-size: 35px;
+}
+
+.login-content {
+    width: 100%;
+    max-width: 390px;
+    margin: auto;
+    padding: 25px 0;
+}
+
+.login-content h1 {
+    margin-bottom: 10px;
+    color: #202020;
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.login-description {
+    margin-bottom: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Login divider */
+
+.login-or {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.login-or span {
+    flex: 1;
+    height: 1px;
+    background: #E5E5E5;
+}
+
+.login-or small {
+    color: #999999;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Username/password fields */
+
+.login-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.login-field label {
+    color: #222222;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.login-field input {
+    width: 100%;
+    height: 43px;
+    padding: 0 13px;
+    border: 1px solid #D8D8D8;
+    border-radius: 7px;
+    outline: none;
+    background: #FFFFFF;
+    color: #333333;
+    font-size: 14px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.login-field input:focus {
+    border-color: #111111;
+    box-shadow: 0 0 0 3px rgba(40, 91, 141, 0.10);
+}
+
+.login-field input::placeholder {
+    color: #B8B8B8;
+}
+
+/* Form errors */
+
+.login-field .errorlist,
+.login-form .errorlist {
+    margin: 0;
+    padding: 0;
+    color: #C0392B;
+    font-size: 12px;
+    list-style: none;
+}
+
+.login-form > .errorlist {
+    margin-bottom: 15px;
+}
+
+/* Login button */
+
+.login-submit {
+    width: 100%;
+    height: 44px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 7px;
+    background: #111111;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-submit:hover {
+    background: #333333;
+}
+
+/* Sign up and back links */
+
+.login-register {
+    margin-top: 28px;
+    color: #555555;
+    font-size: 13px;
+    text-align: center;
+}
+
+.login-register a {
+    color: #111111;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-register a:hover {
+    text-decoration: underline;
+}
+
+.login-back {
+    display: block;
+    margin-top: 25px;
+    color: #777777;
+    font-size: 12px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.login-back:hover {
+    color: var(--gold);
+}
+
+/* Right image panel */
+
+.login-right {
+    position: relative;
+    min-height: 620px;
+    overflow: hidden;
+    background: #111111;
+}
+
+.login-right img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.login-image-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 60px 30px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.68), transparent 55%);
+    text-align: center;
+}
+
+.login-image-overlay span {
+    margin-bottom: 12px;
+    color: #222222;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.login-image-overlay h2 {
+    color: #FFFFFF;
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 3vw, 40px);
+    font-weight: 500;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+    .navbar {
+        padding: 15px 4%;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-menu {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .nav-actions {
+        gap: 9px;
+    }
+
+    .luxury-hero {
+        padding: 55px 6%;
+        gap: 25px;
+    }
+
+    .hero-left h1 {
+        font-size: 52px;
+    }
+
+    .floating-book {
+        width: 140px;
+        height: 220px;
+    }
+
+    .book-center {
+        width: 160px;
+        height: 245px;
+    }
+}
+
+@media (max-width: 800px) {
+    .brand-logo {
+        font-size: 29px;
+    }
+
+    .luxury-hero {
+        flex-direction: column;
+        padding: 60px 6%;
+        text-align: center;
+    }
+
+    .hero-left {
+        max-width: 100%;
+    }
+
+    .hero-left > p {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .hero-actions,
+    .hero-benefits {
+        justify-content: center;
+    }
+
+    .hero-right {
+        width: 100%;
+        min-height: 430px;
+    }
+
+    .books-section {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    /* Login card stacks on smaller screens */
+
+    .login-page {
+        width: 92%;
+        max-width: 520px;
+        margin: 30px auto;
+        grid-template-columns: 1fr;
+    }
+
+    .login-left {
+        min-height: 580px;
+        padding: 25px 8%;
+    }
+
+    .login-right {
+        min-height: 350px;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero-left h1 {
+        font-size: 43px;
+    }
+
+    .hero-right {
+        min-height: 340px;
+    }
+
+    .floating-book {
+        width: 115px;
+        height: 180px;
+    }
+
+    .book-center {
+        top: 35px;
+        width: 135px;
+        height: 210px;
+    }
+
+    .book-left,
+    .book-right {
+        top: 75px;
+    }
+
+    .hero-caption {
+        bottom: 15px;
+    }
+
+    .hero-benefits {
+        gap: 15px;
+    }
+
+    .books-section {
+        padding: 55px 6%;
+    }
+
+    .login-page {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .login-left {
+        min-height: 550px;
+    }
+
+    .login-right {
+        min-height: 280px;
+    }
+
+    .login-logo {
+        font-size: 27px;
+    }
+
+    .login-content h1 {
+        font-size: 25px;
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .floating-book {
+        animation: none;
+    }
+}
+
+
+
+/* =========================================
+   BOOKNEST - SIGNUP PAGE
+========================================= */
+
+.signup-page {
+    min-height: 760px;
+}
+
+.signup-page .login-left,
+.signup-page .login-right {
+    min-height: 760px;
+}
+
+.signup-page .login-content {
+    max-width: 390px;
+    padding: 25px 0;
+}
+
+.signup-page .login-description {
+    margin-bottom: 20px;
+}
+
+.signup-page .login-or {
+    margin: 20px 0;
+}
+
+.signup-form .login-field {
+    margin-bottom: 15px;
+}
+
+.signup-form .login-field input {
+    height: 42px;
+}
+
+.signup-form .login-submit {
+    margin-top: 5px;
+}
+
+.signup-page .login-register {
+    margin-top: 22px;
+}
+
+/* Signup responsive layout */
+
+@media (max-width: 800px) {
+    .signup-page .login-left {
+        min-height: auto;
+    }
+
+    .signup-page .login-content {
+        margin: 35px auto;
+    }
+
+    .signup-page .login-right {
+        min-height: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    .signup-page .login-content {
+        padding: 15px 0;
+    }
+
+    .signup-page .login-right {
+        min-height: 280px;
+    }
+}
+
+
+
+/* =========================================
+   BOOKNEST - BOOK CARD IMAGE DESIGN
+========================================= */
+
+.book-card {
+    overflow: hidden;
+}
+
+.book-image {
+    width: 100%;
+    height: 260px;
+    margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #EEEAE2;
+}
+
+.book-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.book-card:hover .book-image img {
+    transform: scale(1.05);
+}
+
+.no-book-image {
+    text-align: center;
+    color: #777777;
+}
+
+.no-book-image span {
+    font-size: 55px;
+}
+
+.no-book-image p {
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.book-author {
+    color: #777777;
+}
+
+.book-price {
+    display: block;
+    margin: 12px 0;
+    color: #111111;
+    font-size: 20px;
+}
+
+.book-description {
+    min-height: 42px;
+    color: #777777;
+    line-height: 1.6;
+}
+
+.book-stock {
+    margin-top: 12px;
+    color: #555555;
+    font-size: 12px;
+}
+
+.empty-books {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #777777;
+}
+
+/* Mobile image sizing */
+
+@media (max-width: 500px) {
+    .book-image {
+        height: 230px;
+    }
+}
+
